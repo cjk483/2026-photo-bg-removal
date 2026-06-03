@@ -1,0 +1,27 @@
+# Windows / macOS
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Local environment
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated output folders
+build/
+dist/
+output/
+exports/
+cache/
+tmp/
+processed/
+*.spec

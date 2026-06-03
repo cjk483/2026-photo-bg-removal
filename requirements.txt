@@ -1,0 +1,5 @@
+Pillow>=10.0
+click>=8.0
+filetype>=1.2.0
+rembg[cpu]>=2.0.75
+tkinterdnd2>=0.4.3
